@@ -94,7 +94,7 @@ def recipe_one(request):
     ],
     "link": "/recipe/1"
 }
-    return render(request, 'recipe_one.html', context)
+    return render(request, 'recipe.html', context)
     
 def recipe_two(request):
     context = {
@@ -131,4 +131,4 @@ def recipe_two(request):
     ],
     "link": "/recipe/2"
 }
-    return render(request, 'recipe_two.html', context)
+    return render(request, 'recipe.html', context)
