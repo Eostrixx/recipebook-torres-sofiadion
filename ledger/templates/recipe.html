@@ -1,5 +1,6 @@
 {% extends "base.html"%}
 {% block content %}
+Author Name: {{ recipe.author.name }}
     <ul>
         {% for ingredient in recipe.ingredients.all%}
         <li>
