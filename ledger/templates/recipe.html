@@ -1,6 +1,9 @@
 {% extends "base.html"%}
+
 {% block content %}
-Author Name: {{ recipe.author.name }}
+    <h2>Recipe Detail </h2>
+    <h3> {{recipe.name}} </h3>
+    Author Name: {{ recipe.author.name }}
     <ul>
         {% for ingredient in recipe.ingredients.all%}
         <li>
@@ -8,4 +11,4 @@ Author Name: {{ recipe.author.name }}
         </li>
         {% endfor %}
     </ul>
-    {% endblock %}
+{% endblock %}
