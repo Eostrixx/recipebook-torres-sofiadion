@@ -1,0 +1,15 @@
+{% extends "base.html"%}
+
+{% block page_title %}
+Add Image
+{% endblock %}
+
+{% block content %}
+
+<form method="POST" enctype="multipart/form-data">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Add Image</button>
+</form>
+    <a href="{% url 'recipe_detail' recipe_pk %}">Back to Recipe</a>
+{% endblock %}
