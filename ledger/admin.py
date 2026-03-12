@@ -3,8 +3,10 @@ from .models import Ingredient, Recipe, RecipeIngredient, Profile, RecipeImage
 from django.contrib.auth.models import User
 from django.contrib.auth.admin import UserAdmin as BaseUserAdmin
 
+
 class ProfileInline(admin.StackedInline):
     model = Profile
+
 
 class UserAdmin(BaseUserAdmin):
     inlines = [ProfileInline,]

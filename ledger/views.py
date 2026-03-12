@@ -11,7 +11,7 @@ from .forms import RecipeForm, RecipeImageForm
 def recipe_list(request):
     recipes = Recipe.objects.all()
     context = {"recipes": recipes}
-    return render(request, 'recipe_list.html', context)   
+    return render(request, 'recipe_list.html', context)
 
 
 @login_required
